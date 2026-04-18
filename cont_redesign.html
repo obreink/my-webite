@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CI/CD Pipelines</title>
+  <meta name="description" content="DevOps CI/CD portfolio showcasing automation with GitHub Actions and Docker.">
+  <link rel="stylesheet" href="css/tech-redesign.css">
+</head>
+<body>
+  <div class="page-wrap">
+    <header class="tech-header">
+      <div class="brand">
+        <div>
+          <h1>CI/CD Pipelines</h1>
+          <span class="tag">Continuous Integration and Continuous Deployment</span>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index_redesign.html">Home</a></li>
+          <li><a href="sign_redesign.html">Sign Up</a></li>
+          <li><a href="signin_redesign.html">Sign In</a></li>
+          <li><a href="cloud_redesign.html">Cloud</a></li>
+          <li><a href="jenkin_redesign.html">DevOps Services</a></li>
+          <li><a class="active" href="cont_redesign.html">CI/CD</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="panel">
+        <h3>CI/CD Explained</h3>
+        <p>CI/CD (Continuous Integration and Continuous Delivery/Deployment) automates the software lifecycle from code commit to production.</p>
+      </section>
+
+      <section class="panel">
+        <h3>CI/CD Pipelines</h3>
+        <p>
+          Continuous Integration and Continuous Deployment (CI/CD) are at the heart of modern DevOps practices.
+          Below is an example of a CI/CD pipeline configuration written in GitHub Actions YAML syntax.
+        </p>
+        <h3>GitHub Actions Pipeline</h3>
+        <pre>
+name: CI/CD Pipeline
+
+on: [push]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Build
+        run: echo "Compiling the code..."
+
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Unit Tests
+        run: |
+          echo "Running unit tests..."
+          sleep 5
+          echo "Code coverage is 90%"
+      - name: Lint
+        run: |
+          echo "Linting code..."
+          sleep 2
+          echo "No lint issues found."
+
+  deploy:
+    runs-on: ubuntu-latest
+    needs: [build, test]
+    environment: production
+    steps:
+      - name: Deploy
+        run: |
+          echo "Deploying application..."
+          echo "Application successfully deployed."
+        </pre>
+      </section>
+
+      <div class="card-container">
+        <div class="card">
+          <img src="images/blog.jpg" alt="CI/CD pipeline illustration">
+          <div class="card-content">
+            <h3>CI/CD Pipelines</h3>
+            <p><strong>A CI/CD pipeline:</strong> is an automated process that combines continuous integration (CI) and continuous delivery/deployment (CD) to streamline the software development lifecycle.</p>
+            <button type="button">Learn More</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/blog.jpg" alt="Benefits of CI/CD">
+          <div class="card-content">
+            <h3>Why CI/CD Is Popular</h3>
+            <ul>
+              <li>Fast and frequent releases</li>
+              <li>Consistent quality through automated testing</li>
+              <li>Reduced manual deployment errors</li>
+              <li>Scalable workflows with cloud-native tooling</li>
+            </ul>
+            <button type="button">Learn More</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/blog.jpg" alt="Cloud deployment types">
+          <div class="card-content">
+            <h3>Types of Cloud CI/CD</h3>
+            <ul>
+              <li>Automated builds and unit testing</li>
+              <li>Docker image creation and publishing</li>
+              <li>Deployment to cloud platforms (AWS, Azure, GCP)</li>
+              <li>Rollback strategies for failed deployments</li>
+            </ul>
+            <button type="button">Learn More</button>
+          </div>
+        </div>
+      </div>
+
+      <section class="sections">
+        <article class="panel">
+          <h3>Key Features</h3>
+          <ul>
+            <li>Automated testing with <strong>PyTest</strong></li>
+            <li>Docker image build and push</li>
+            <li>Deployment to cloud server via GitHub Actions</li>
+            <li>Rollback strategy for failed deployments</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h3>Reflection</h3>
+          <p>
+            Removing unnecessary steps, parallelizing tasks, and simplifying complex stages speeds up delivery. Eliminating redundant steps, running independent tasks in parallel, and simplifying processes streamlines workflows, reduces bottlenecks, and ensures faster, more reliable software deployment.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <section class="contact-strip">
+      <p><strong>Phone:</strong> 0899 550 339</p>
+      <p><strong>Email:</strong> obreinkachiri@gmail.com</p>
+      <p><strong>Git Repo:</strong> <a href="https://github.com/obrein" target="_blank" rel="noopener noreferrer">github.com/obrein</a></p>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Obrein DevOps Portfolio. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>

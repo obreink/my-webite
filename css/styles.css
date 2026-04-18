@@ -1,0 +1,348 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: lightblue;
+}
+
+header {
+  background-color: #1f2937;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+header.cloud-header {
+  background: linear-gradient(135deg, #0A192F, #1E3A8A);
+  color: #E6EDF3;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header h1 {
+  margin: 0;
+  color: #58A6FF;
+}
+
+header p {
+  font-size: 1.2em;
+  margin: 10px 0 20px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 0;
+}
+
+nav a {
+  color: #E6EDF3;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a.active {
+  color: #2ECC71;
+  border-bottom: 2px solid #2ECC71;
+}
+
+nav a:hover {
+  color: #58A6FF;
+}
+
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: white;
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 20px;
+  flex-grow: 1;
+}
+
+.card-content h3 {
+  margin-top: 0;
+  color: #1f2937;
+}
+
+.card-content p {
+  font-size: 14px;
+  color: #4b5563;
+}
+
+.card-content button {
+  margin-top: 15px;
+  padding: 10px 15px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.card-content button:hover {
+  background-color: #1e40af;
+}
+
+
+section {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  color: black;
+  margin-bottom: 15px;
+  font-size: 24px;
+  text-align: center;
+}
+
+section p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333333;
+  margin-bottom: 20px;
+}
+
+section ul {
+  list-style: disc;
+  padding-left: 20px;
+  color: #444444;
+}
+
+section ul li {
+  margin-bottom: 8px;
+}
+
+
+footer {
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  border-top: 2px solid #00B8D9;
+}
+
+footer a {
+  color: #00c896;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+
+#contact p {
+  margin: 8px 0;
+}
+
+#contact h2 {
+  color: #58A6FF;
+  margin-bottom: 10px;
+}
+
+
+.cta {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #2ECC71;
+  color: #0A192F;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+
+.form-container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: rgba(255,255,255,0.9);
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+.form-container h2 {
+  text-align: center;
+  color: #00c896;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+button {
+  background-color: #00c896;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #009f7a;
+}
+
+
+.jenkins-banner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f97316;
+  padding: 40px;
+}
+
+
+.docker-banner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: blue;
+  padding: 40px;
+}
+
+/* Banner Images */
+.jenkins-banner img,
+.docker-banner img {
+  max-width: 90%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.jenkins-banner img:hover,
+.docker-banner img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+}
+
+
+pre {
+  background: #272822;
+  color: #f8f8f2;
+  padding: 15px;
+  border-radius: 6px;
+  overflow-x: auto;
+}
+
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .card-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+  }
+
+  header h1 {
+    font-size: 1.5em;
+  }
+
+  section {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .jenkins-banner img,
+  .docker-banner img {
+    height: 200px;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+  .card-container {
+    justify-content: space-around;
+  }
+
+  .card {
+    width: 45%;
+  }
+
+  header h1 {
+    font-size: 2em;
+  }
+
+  section {
+    margin: 30px;
+    padding: 25px;
+  }
+
+  .jenkins-banner img,
+  .docker-banner img {
+    height: 250px;
+  }
+}
+
+
+@media (min-width: 1025px) {
+  .card-container {
+    justify-content: center;
+  }
+
+  .card {
+    width: 300px;
+  }
+
+  header h1 {
+    font-size: 2.5em;
+  }
+
+  section {
+    margin: 40px auto;
+    padding: 30px;
+  }
+
+  .jenkins-banner img,
+  .docker-banner img {
+    height: 300px;
+  }
+}
